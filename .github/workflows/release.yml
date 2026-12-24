@@ -73,7 +73,7 @@ jobs:
       # Builds the installers, signs the updater bundles and uploads them with latest.json
       # to a draft release. The app's updater ignores drafts, so publishing the release is
       # the manual step that ships an update.
-      - uses: tauri-apps/tauri-action@1deb371b0cd8bd54025b384f1cd735e725c4060f # action-v1.0.0
+      - uses: tauri-apps/tauri-action@2bdb93444bec41549fade7826d20ae1631b599eb # action-v1.0.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # The private signing key exists only as these two repository secrets.
